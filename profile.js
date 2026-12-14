@@ -9,12 +9,12 @@ window.PROFILE = {
     "soft": "#F2F3F5",
     "accent": "#DDDE34"
   },
-  "name": "Tony Evans",
+  "name": "Gaylan Lubo",
   "title": "Cybersecurity Instructor | GRC | Security Awareness | CRISC",
-  "location": "Lithonia, GA",
+  "location": "Atlanta, GA",
   "tagline": "I teach and mentor the next generation of cybersecurity professionals while managing Governance, Risk, and Compliance (GRC) initiatives, including security awareness programs, Data Loss Prevention (DLP) monitoring, and third-party vendor risk assessments.",
   "links": {
-    "email": "tonyaevansjr@gmail.com",
+    "email": "gaylanlybo5@gmail.com",
     "github": "",
     "linkedin": "https://www.linkedin.com/in/tonyaevansjr/"
   },
