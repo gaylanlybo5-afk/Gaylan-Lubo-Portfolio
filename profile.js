@@ -25,13 +25,13 @@ window.PROFILE = {
   ],
   "projects": [
     {
-      "name": "Governance Program Design",
-      "lane": "Govern",
+      "name": "Final chose your own application",
+      "lane": "Coding",
       "summary": "Group capstone (with Adepoju and Awoye): a security governance program for a case-study company, covering the problem statement, scope, vision and mission, and current state.",
       "files": [
         {
-          "label": "Final paper",
-          "url": "https://drive.google.com/file/d/1im3WNLGuKB_MUP2s6ZgdNo-ScmYR2xwz/view?usp=sharing"
+          "label": "Final code",
+          "url": "https://drive.google.com/file/d/1XFSZkPjUjs6b1tBelMRwnT6Te3-VqzQZ/view?usp=sharing"
         }
       ]
     },
