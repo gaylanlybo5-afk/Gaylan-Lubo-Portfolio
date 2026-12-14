@@ -36,16 +36,16 @@ window.PROFILE = {
       ]
     },
     {
-      "name": "Risk Asset Inventory",
-      "lane": "Govern",
+      "name": "Pizza chatbot",
+      "lane": "coding",
       "summary": "An asset inventory report that lists each asset with its sensitive data types, owner, importance, and recovery time objective.",
       "tools": [
         "Clearwater IRM"
       ],
       "files": [
         {
-          "label": "Inventory report",
-          "url": "https://drive.google.com/file/d/1DGfgqQlYCwd3keW1hbxJiGiOljsySvRg/view"
+          "label": "final code",
+          "url": "https://drive.google.com/file/d/1b8R3PP77TwEOP969ckXsI0DdHEigEnR3/view?usp=sharing"
         }
       ]
     },
